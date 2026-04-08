@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  --bg: #fafafa;
+  --panel: #ffffff;
+  --line: #ebe9e9;
+  --line-strong: #e4e4e4;
+  --text: #151515;
+  --muted: #8d8a8a;
+  --muted-soft: #818898;
+  --accent: #94c245;
+  --accent-dark: #7ea52f;
+  --accent-soft: rgba(148, 194, 69, 0.06);
+  --gold: #a67e05;
+  --gold-bg: rgba(166, 126, 5, 0.1);
+  --lavender: #d189fb;
+  --lavender-bg: rgba(209, 137, 251, 0.11);
+  --success: #009a73;
+  --success-bg: rgba(0, 154, 115, 0.1);
+  --danger: #e7000b;
+  --danger-bg: rgba(231, 0, 11, 0.08);
+  --violet: #8910ca;
+  --violet-bg: rgba(137, 16, 202, 0.08);
+  --radius: 10px;
+  --shadow: 0 1px 0 rgba(21, 21, 21, 0.03);
+  font-family: Roboto, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+textarea {
+  resize: vertical;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Base generic utilities used across pages */
+.hidden {
+  display: none;
+}
+
+.full-row {
+  grid-column: 1 / -1;
+}
+
+.stack {
+  display: grid;
+  gap: 22px;
+}
+
+/* ── Generic Table Toolbar ── */
+.tableToolbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 14px;
+}
+
+.tableActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tableSearch {
+  width: min(100%, 287px);
+  height: 35px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.tableSearch input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+}
+
+.filterBtn {
+  height: 35px;
+  padding: 0 14px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.filterBtn:hover {
+  background: #f7f7f7;
+  border-color: #d1d1d1;
+}
+
+/* ── Filter Modal ── */
+.filterModalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(21, 21, 21, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 20px;
+}
+
+.filterModalContent {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+.filterModalHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.filterModalHeader h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.filterModalClose {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--muted);
+  display: flex;
+}
+
+.filterModalBody {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filterModalFooter {
+  padding: 16px 22px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  background: #fbfbfb;
+  border-radius: 0 0 14px 14px;
+}
+
+.filterField {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.filterField label {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.filterSelect {
+  width: 100%;
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-size: 0.88rem;
+  outline: none;
+  appearance: none;
+  background: #fff;
+}
